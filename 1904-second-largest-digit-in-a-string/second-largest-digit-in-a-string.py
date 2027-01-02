@@ -2,7 +2,7 @@ class Solution:
     def secondHighest(self, s: str) -> int:
         l=[]
         for j in s:
-            if j not in "abcdefghijklmnopqrstuvwxyz":
+            if j.isdigit():
                 l.append(j)
         l=list(map(int,l))
         k=set(l)
